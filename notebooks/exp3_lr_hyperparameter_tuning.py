@@ -17,6 +17,7 @@ import dagshub
 mlflow.set_tracking_uri("https://dagshub.com/rawnakjain/mlops-mini-project.mlflow")
 dagshub.init(repo_owner='rawnakjain', repo_name='mlops-mini-project', mlflow=True)
 
+
 # Load the data
 # Load the data
 df = pd.read_csv('https://raw.githubusercontent.com/campusx-official/jupyter-masterclass/main/tweet_emotions.csv').drop(columns=['tweet_id'])
